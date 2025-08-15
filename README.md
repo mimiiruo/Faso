@@ -1,0 +1,2 @@
+# Faso
+Airdrop hunting
